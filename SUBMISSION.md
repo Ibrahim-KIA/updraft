@@ -8,7 +8,7 @@
 ## Steps that are yours, in order
 
 1. **Register** on cloud9.devpost.com and accept its rules. JetBrains then emails free trial codes within 5 business days, so do this soon.
-2. **Create an empty public GitHub repository** called `updraft` on your account (GitHub does not let me create repositories). Tell me when it exists; I push the code and deploy the playable link for free.
+2. Done: the code is public at https://github.com/Ibrahim-KIA/updraft (MIT licence), and the game is live at https://updraft-booth.vercel.app/ (leaderboard screen: /board.html) on Vercel's free plan. Each push to the repository redeploys it.
 3. **Use a JetBrains tool for real.** Judges score this. With the trial code, either:
    - open the repository in **WebStorm**, start **Junie**, and give it the three tasks below, or
    - install the **Junie GitHub Action** on the repository (in the Junie command-line tool, `/install-github-action`) with your Junie key as a repository secret. I then open the three tasks as GitHub issues and Junie answers them with pull requests, which you or I merge after the tests pass.

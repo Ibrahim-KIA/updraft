@@ -2,7 +2,7 @@
 
 A one-minute climbing game built for event booths. Bounce up through nine skies, from morning blue to the aurora, boost to save a fall, and try to reach **cloud nine** before the clock runs out. Play alone against a ghost of the bot, or two players side by side on the same sky.
 
-**Play it:** https://ibrahim-kia.github.io/updraft/ · **Leaderboard screen:** https://ibrahim-kia.github.io/updraft/board.html
+**Play it:** https://updraft-booth.vercel.app/ · **Leaderboard screen:** https://updraft-booth.vercel.app/board.html
 
 Made for Category 3 (Event Mini Game) of the Cloud9 x JetBrains "Sky's The Limit" Hackathon 2026.
 
