@@ -1,0 +1,34 @@
+:root { --ink: #fff; --accent: #ffd23f; --p1: #ff7a59; --p2: #5ad1ff; --bg: #081226; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); font: 16px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; overflow: hidden; touch-action: none; user-select: none; }
+canvas { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; }
+.title { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; pointer-events: none; padding: 24px; }
+body:not([data-mode="attract"]) .title { display: none; }
+.title h1 { margin: 0; font: 900 clamp(56px, 11vw, 140px)/0.9 "Trebuchet MS", system-ui, sans-serif; letter-spacing: 0.04em; color: #fff; text-shadow: 0 6px 0 #ff7a59, 0 12px 30px rgba(0,0,0,0.5); }
+.tag { margin: 18px 0 8px; font-size: clamp(16px, 2.2vw, 24px); font-weight: 600; text-shadow: 0 2px 8px rgba(0,0,0,0.6); }
+.press { margin: 18px 0; font-size: clamp(20px, 3vw, 32px); font-weight: 800; color: var(--accent); animation: pulse 1.2s ease-in-out infinite; text-shadow: 0 2px 10px rgba(0,0,0,0.6); }
+@keyframes pulse { 50% { opacity: 0.35; } }
+@media (prefers-reduced-motion: reduce) { .press { animation: none; } }
+.starts { display: flex; gap: 14px; pointer-events: auto; }
+.starts button, dialog button, dialog a { font: inherit; font-weight: 800; border: 0; border-radius: 12px; padding: 14px 24px; background: #fff; color: #081226; cursor: pointer; text-decoration: none; }
+.starts button + button { background: var(--p2); }
+.how { display: grid; gap: 6px; margin: 26px 0 0; font-size: 15px; background: rgba(0,0,0,0.45); padding: 14px 18px; border-radius: 12px; text-align: left; }
+.how div { display: flex; gap: 10px; }
+.how dt { font-weight: 800; min-width: 84px; color: var(--accent); }
+.how dd { margin: 0; }
+.pads { position: fixed; left: 0; right: 0; bottom: 0; display: none; justify-content: space-between; padding: 12px; gap: 12px; pointer-events: none; }
+@media (pointer: coarse) { body[data-mode="solo"] .pads, body[data-mode="versus"] .pads, body[data-mode="results"] .pads { display: flex; } }
+body:not([data-mode="versus"]) .pad.p2 { display: none; }
+.pad { display: flex; gap: 8px; pointer-events: auto; }
+.pad button { width: 72px; height: 72px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.6); background: rgba(0,0,0,0.35); color: #fff; font: 800 22px system-ui, sans-serif; touch-action: none; }
+.pad button.boost { width: 96px; border-radius: 36px; font-size: 16px; background: rgba(111,247,255,0.35); }
+dialog { border: 0; border-radius: 16px; padding: 24px; max-width: 440px; width: 92vw; background: #fff; color: #081226; }
+dialog::backdrop { background: rgba(0,0,0,0.6); }
+dialog h2 { margin-top: 0; }
+dialog label { display: block; margin: 12px 0; font-weight: 600; }
+dialog label.row { display: flex; gap: 8px; align-items: center; }
+dialog select, dialog input[type=text], dialog input:not([type]) { display: block; width: 100%; margin-top: 4px; padding: 8px; font: inherit; border: 1px solid #c8d0dc; border-radius: 8px; }
+.ops { display: grid; gap: 8px; margin: 14px 0; }
+.ops button, .ops a { background: #eef2f8; text-align: center; padding: 10px; }
+.ops .danger { background: #ffe3e0; color: #a4321f; }
+.close { width: 100%; background: #081226 !important; color: #fff !important; }

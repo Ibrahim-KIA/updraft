@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>Updraft: Sky's the Limit</title>
+  <meta name="description" content="A one-minute climbing game for event booths. Bounce up through nine skies, boost to save a fall, and race a friend to cloud nine.">
+  <meta name="theme-color" content="#081226">
+  <link rel="icon" href="favicon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="src/main.js"></script>
+</head>
+<body data-mode="attract">
+  <canvas id="game" aria-label="Updraft game"></canvas>
+
+  <section class="title" aria-live="polite">
+    <h1>UPDRAFT</h1>
+    <p class="tag">Sky's the limit. One minute to reach cloud nine.</p>
+    <p class="press">Press any button to play</p>
+    <div class="starts">
+      <button id="start-1p" type="button">1 player</button>
+      <button id="start-2p" type="button">2 players</button>
+    </div>
+    <dl class="how">
+      <div><dt>Steer</dt><dd>A / D or ← / →, stick, or ◀ ▶</dd></div>
+      <div><dt>Boost</dt><dd>W, Space or ↑, the A button, or BOOST. Saves a fall.</dd></div>
+      <div><dt>2 players</dt><dd>Player 2 presses ↑ or their own A button</dd></div>
+    </dl>
+  </section>
+
+  <div class="pads">
+    <div class="pad" data-player="0"><button data-act="left" aria-label="Player 1 left">◀</button><button data-act="boost" class="boost">BOOST</button><button data-act="right" aria-label="Player 1 right">▶</button></div>
+    <div class="pad p2" data-player="1"><button data-act="left" aria-label="Player 2 left">◀</button><button data-act="boost" class="boost">BOOST</button><button data-act="right" aria-label="Player 2 right">▶</button></div>
+  </div>
+
+  <dialog id="operator" aria-labelledby="op-title">
+    <form method="dialog">
+      <h2 id="op-title">Booth settings</h2>
+      <label>Round length
+        <select id="op-seconds"><option value="30">30 seconds</option><option value="45">45 seconds</option><option value="60">60 seconds</option><option value="90">90 seconds</option></select>
+      </label>
+      <label class="row"><input type="checkbox" id="op-sound"> Sound on</label>
+      <label>Event name (saved with each score)
+        <input id="op-event" maxlength="40" placeholder="For example: GDC 2027">
+      </label>
+      <p><span id="op-count">0</span> scores today on this computer.</p>
+      <div class="ops">
+        <button type="button" id="op-export">Download scores (CSV)</button>
+        <a href="board.html" target="_blank" rel="noopener">Open the leaderboard screen</a>
+        <button type="button" id="op-full">Full screen</button>
+        <button type="button" id="op-clear" class="danger">Clear today's scores</button>
+      </div>
+      <button value="close" class="close">Done</button>
+    </form>
+  </dialog>
+  <noscript>Updraft needs JavaScript to run.</noscript>
+</body>
+</html>

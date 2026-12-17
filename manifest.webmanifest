@@ -1,0 +1,10 @@
+{
+  "name": "Updraft: Sky's the Limit",
+  "short_name": "Updraft",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#081226",
+  "theme_color": "#081226",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
